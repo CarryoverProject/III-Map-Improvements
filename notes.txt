@@ -1,0 +1,5 @@
+find/upscale + gamma correct the following textures:
+
+indwarebwall.png
+izzy_greyGirder.png
+roofmidbrown64.png
